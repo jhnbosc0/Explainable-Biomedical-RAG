@@ -144,6 +144,10 @@ The application does not display or export the API key.
 ```bash
 python -m streamlit run app.py
 ```
+## System Architecture
+
+![Explainable Biomedical RAG Architecture](architecture/architecture.png)
+
 
 The application will be accessible through the local Streamlit interface.
 
