@@ -1,0 +1,19 @@
+.venv/
+venv/
+__pycache__/
+.env
+.streamlit/secrets.toml
+data/
+*.pyc
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,6 @@
+streamlit>=1.40.0
+openai>=1.50.0
+biopython>=1.84
+pandas>=2.0.0
+scikit-learn>=1.4.0
+requests>=2.31.0
